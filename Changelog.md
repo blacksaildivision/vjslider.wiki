@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+* Add possibility of displaying more than 1 slide in slider viewport
+* Migrate Sass/Autoprefixer from Gulp To WebPack
+* Fix issue with Object.assign()
+
 ## 1.0.2
 * Vertical centering for slides added
 * Migrate local server from Gulp to WebPack
