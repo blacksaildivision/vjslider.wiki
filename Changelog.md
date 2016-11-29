@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+* Fix bug with exception (invalid order of parsing passed settings)
+* Remove unused `gulpfile.js`
+
 ## 1.0.4
 * Fix bug with empty space in slider when element was not visible, (ie. `display: none;`)
 * Gulp and all gulp plugins removed from dependencies in favor of running casperjs tests from npm command `npm test`
