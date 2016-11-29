@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.4
+* Fix bug with empty space in slider when element was not visible, (ie. `display: none;`)
+* Gulp and all gulp plugins removed from dependencies in favor of running casperjs tests from npm command `npm test`
+* Update missing documentation on some functions
+* Update all packages to latest versions
+* Add `destroy()` method that can revert HTML to original version and remove slider
+* Remove `oTransitionEnd` event
+* Add `reload()` method with possibility to alter options 
+* Add tests for new functionalities and remove linter warnings from test files
+ 
 ## 1.0.3
 * Add possibility of displaying more than 1 slide in slider viewport
 * Migrate Sass/Autoprefixer from Gulp To WebPack
