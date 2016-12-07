@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+* Add slides cloning when number of slides < number of visible slides. No exception thrown.
+* Update all packages to latest versions
+* Change demo pages to use single JS file instead of separate script embedded in each file
+
 ## 1.0.5
 * Fix bug with exception (invalid order of parsing passed settings)
 * Remove unused `gulpfile.js`
