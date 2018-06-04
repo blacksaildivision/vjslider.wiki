@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7
+* Add touch support for mobile devices and mouse swipes as a desktop fallback
+* Fix bug when parent container has display: none or was positioned outside of the screen
+* Migrate to Webpack 4
+* Replace CasperJS with Jest and Puppeteer
+* Update packages to latest versions
+
 ## 1.0.6
 * Add slides cloning when number of slides < number of visible slides. No exception thrown.
 * Update all packages to latest versions
