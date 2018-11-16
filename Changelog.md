@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.8
+* Update all libraries to latest version to avoid all possible vulnerabilities
+
 ## 1.0.7
 * Add touch support for mobile devices and mouse swipes as a desktop fallback
 * Fix bug when parent container has display: none or was positioned outside of the screen
