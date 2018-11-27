@@ -1,5 +1,3 @@
-# Changelog
-
 ## 1.0.9
 * Update all libraries to latest version to avoid `flatmap-stream` package critical vulnerability
 
