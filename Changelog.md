@@ -1,3 +1,6 @@
+## 1.0.10
+* Update all dependencies to latest versions
+
 ## 1.0.9
 * Update all libraries to latest version to avoid `flatmap-stream` package critical vulnerability
 
