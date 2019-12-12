@@ -1,3 +1,6 @@
+## 1.0.11
+* Update all dependencies to latest versions
+
 ## 1.0.10
 * Update all dependencies to latest versions
 
