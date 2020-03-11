@@ -1,3 +1,7 @@
+## 1.1.0
+* Add new option `waitForAnimationEnd`. By default it’s set to `true`. When this option is enabled `next()` and `prev()` methods will wait until the slide animation will end
+* Update all dependencies to latest versions 
+
 ## 1.0.11
 * Update all dependencies to latest versions
 
