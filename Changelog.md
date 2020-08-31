@@ -1,3 +1,9 @@
+# Changelog moved
+
+Change log for version 2.*.* of the slider can be found in repo file: [CHANGELOG.md](https://github.com/blacksaildivision/vjslider/blob/master/CHANGELOG.md)
+***
+
+
 ## 1.1.1
 * Add support for `passive` option in `addEventListener` 
 * Update all dependencies to latest versions 
